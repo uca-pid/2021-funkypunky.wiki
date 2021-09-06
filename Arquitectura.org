@@ -1,0 +1,4 @@
+
+Diagrama: [[https://ibb.co/fdXVxK6]]
+
+Documento de arquitectura de la aplicación en formato C4.
